@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>bb</title>
+	<link rel="stylesheet" href="xgvxv.css">
+</head>
+	
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>SQL Тест (UPDATE жана DISTINCT)</h1>
+<p class="subtitle">Туура жоопту белгилеңиз</p>
+
+<form id="quiz">
+
+<div class="question">
+<h3>1. Кайсы SQL командасы маалыматты жаңыртат?</h3>
+<label><input type="radio" name="q1" value="0"> SELECT</label>
+<label><input type="radio" name="q1" value="1"> UPDATE</label>
+<label><input type="radio" name="q1" value="0"> INSERT</label>
+<label><input type="radio" name="q1" value="0"> CREATE</label>
+</div>
+
+<div class="question">
+<h3>2. DISTINCT эмне үчүн колдонулат?</h3>
+<label><input type="radio" name="q2" value="1"> Уникалдуу маалымат алуу</label>
+<label><input type="radio" name="q2" value="0"> Таблица түзүү</label>
+<label><input type="radio" name="q2" value="0"> Маалымат өчүрүү</label>
+<label><input type="radio" name="q2" value="0"> Жаңы колонка кошуу</label>
+</div>
+
+<div class="question">
+<h3>3. WHERE жок UPDATE эмне кылат?</h3>
+<label><input type="radio" name="q3" value="1"> Бардык саптарды өзгөртөт</label>
+<label><input type="radio" name="q3" value="0"> Бир гана сапты өзгөртөт</label>
+<label><input type="radio" name="q3" value="0"> Таблица өчөт</label>
+<label><input type="radio" name="q3" value="0"> Ката чыгат</label>
+</div>
+
+<div class="question">
+<h3>4. SELECT DISTINCT city FROM students</h3>
+<label><input type="radio" name="q4" value="1"> Уникалдуу шаарларды чыгарат</label>
+<label><input type="radio" name="q4" value="0"> Бардык студенттер</label>
+<label><input type="radio" name="q4" value="0"> Студенттердин жашы</label>
+<label><input type="radio" name="q4" value="0"> Таблица түзөт</label>
+</div>
+
+<div class="question">
+<h3>5. UPDATE students SET age=20 WHERE city='Osh'</h3>
+<label><input type="radio" name="q5" value="1"> Osh студенттеринин жашын 20 кылат</label>
+<label><input type="radio" name="q5" value="0"> Таблица өчөт</label>
+<label><input type="radio" name="q5" value="0"> Жаңы студент кошот</label>
+<label><input type="radio" name="q5" value="0"> Шаар өчөт</label>
+</div>
+
+<div class="question">
+<h3>6. DISTINCT кайсы жерде жазылат?</h3>
+<label><input type="radio" name="q6" value="1"> SELECTтен кийин</label>
+<label><input type="radio" name="q6" value="0"> FROMдон кийин</label>
+<label><input type="radio" name="q6" value="0"> WHEREден кийин</label>
+<label><input type="radio" name="q6" value="0"> SETтен кийин</label>
+</div>
+
+<div class="question">
+<h3>7. UPDATE командасы эмне кылат?</h3>
+<label><input type="radio" name="q7" value="1"> Бар болгон маалыматты өзгөртөт</label>
+<label><input type="radio" name="q7" value="0"> Жаңы таблица түзөт</label>
+<label><input type="radio" name="q7" value="0"> Маалымат өчүрөт</label>
+<label><input type="radio" name="q7" value="0"> База түзөт</label>
+</div>
+
+<div class="question">
+<h3>8. DISTINCT колдонулганда эмне болот?</h3>
+<label><input type="radio" name="q8" value="1"> Кайталанган саптар көрсөтүлбөйт</label>
+<label><input type="radio" name="q8" value="0"> Таблица өчөт</label>
+<label><input type="radio" name="q8" value="0"> Маалымат кошулат</label>
+<label><input type="radio" name="q8" value="0"> Колонка кошулат</label>
+</div>
+
+<div class="question">
+<h3>9. UPDATE кайсы маалыматка иштейт?</h3>
+<label><input type="radio" name="q9" value="1"> Бар болгон маалыматка</label>
+<label><input type="radio" name="q9" value="0"> Жаңы маалыматка</label>
+<label><input type="radio" name="q9" value="0"> Таблица аттарына</label>
+<label><input type="radio" name="q9" value="0"> База аттарына</label>
+</div>
+
+<div class="question">
+<h3>10. SELECT DISTINCT age FROM students</h3>
+<label><input type="radio" name="q10" value="1"> Уникалдуу жаштарды чыгарат</label>
+<label><input type="radio" name="q10" value="0"> Бардык студенттер</label>
+<label><input type="radio" name="q10" value="0"> Таблица түзөт</label>
+<label><input type="radio" name="q10" value="0"> Маалымат кошот</label>
+</div>
+
+<div class="question">
+<h3>11. UPDATE students SET age=age+1</h3>
+<label><input type="radio" name="q11" value="1"> Бардык студенттердин жашын 1ге көбөйтөт</label>
+<label><input type="radio" name="q11" value="0"> Таблица өчөт</label>
+<label><input type="radio" name="q11" value="0"> Шаар өзгөрөт</label>
+<label><input type="radio" name="q11" value="0"> Маалымат кошулат</label>
+</div>
+
+<div class="question">
+<h3>12. DISTINCT көбүнчө кайсы учурда колдонулат?</h3>
+<label><input type="radio" name="q12" value="1"> Уникалдуу маалымат керек болгондо</label>
+<label><input type="radio" name="q12" value="0"> Таблица өчүрүүдө</label>
+<label><input type="radio" name="q12" value="0"> Маалымат кошууда</label>
+<label><input type="radio" name="q12" value="0"> Таблица түзүүдө</label>
+</div>
+
+<button type="button" onclick="checkTest()">Тестти текшерүү</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+function checkTest(){
+
+let score = 0;
+
+let answers = document.querySelectorAll("input[type='radio']:checked");
+
+answers.forEach((a)=>{
+score += Number(a.value);
+});
+
+let result = document.getElementById("result");
+
+result.innerHTML = "Сиздин жыйынтык: " + score + " / 12";
+
+result.style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
